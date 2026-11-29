@@ -4,9 +4,9 @@ SmartRideAI là ứng dụng Android hỗ trợ tìm tuyến đường, so sánh
 
 ## Cài đặt
 
-- Mở mục **Releases** của kho này.
-- Chọn bản phát hành mới nhất.
-- Tải tệp `SmartRideAI.apk` rồi cài đặt trên Android.
+- Tải gói `SmartRideAI-1.2.1.zip` từ website.
+- Mở ứng dụng Tệp và giải nén gói ZIP.
+- Bấm tệp `SmartRideAI.apk` bên trong rồi cài đặt trên Android.
 - Nếu Android cảnh báo nguồn cài đặt, chỉ cho phép trình duyệt hoặc ứng dụng quản lý tệp cài đúng tệp vừa tải, sau đó tắt lại quyền này.
 
 > Giá hiển thị trong ứng dụng là ước tính tham khảo. Giá cuối cùng do ứng dụng của hãng xe xác nhận.

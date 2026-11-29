@@ -2,7 +2,7 @@ const config = window.SMART_RIDE_CONFIG || {};
 const modal = document.querySelector("#release-modal");
 
 function resolveDownloadUrl() {
-  if (window.location.hostname.endsWith(".github.io")) return "SmartRideAI.apk";
+  if (window.location.hostname.endsWith(".github.io")) return "SmartRideAI-1.2.1.zip";
   if (config.playStoreUrl !== "github-release-auto") return config.playStoreUrl || "";
   const isGitHubPages = window.location.hostname.endsWith(".github.io");
   if (!isGitHubPages) return "";
