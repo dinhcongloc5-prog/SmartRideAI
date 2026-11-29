@@ -45,7 +45,7 @@
         <div class="phone">
           <div class="screen">
             <div class="phone-head"><img src="assets/smartride-icon.png" alt=""><span>SmartRide<span style="color:#c084fc">AI</span></span></div>
-            <img class="robot" src="assets/ai-robot.png" alt="Robot trợ lý SmartRideAI">
+            <img class="robot" src="assets/ai-robot.png" alt="Robot trợ lý SmartRideAI" fetchpriority="high">
             <div class="route-box">
               <div class="route"><i></i><div><small>Điểm đón</small><strong>Bạch Mai, Hà Nội</strong></div></div>
               <div class="route"><i></i><div><small>Điểm đến</small><strong>Hồ Gươm, Hà Nội</strong></div></div>
@@ -104,7 +104,7 @@
           </div>
         </div>
         <div class="qr-card">
-          <img src="assets/qr-smartrideai-website.png" alt="Mã QR mở website SmartRideAI">
+          <img src="assets/qr-smartrideai-website.png" alt="Mã QR mở website SmartRideAI" loading="lazy">
           <strong>Quét để mở SmartRideAI</strong>
           <span>Trang tải ứng dụng, hướng dẫn và biểu mẫu góp ý</span>
           <a class="button button-primary" href="SmartRideAI.apk" download="SmartRideAI.apk">Tải APK trực tiếp</a>
@@ -116,6 +116,6 @@
   <footer class="footer"><div class="container footer-inner"><span>© <span data-current-year></span> SmartRideAI</span><div class="footer-links"><a data-feedback-link target="_blank" rel="noopener noreferrer" href="#">Gửi góp ý</a><a href="privacy.html">Quyền riêng tư</a><a href="terms.html">Điều khoản</a><a href="delete-account.html">Xóa tài khoản</a><a href="support.html">Hỗ trợ</a></div></div></footer>
 
   <div class="modal" id="release-modal" role="dialog" aria-modal="true" aria-labelledby="release-title"><div class="modal-card"><h3 id="release-title">Chưa xác định được liên kết GitHub Release</h3><p>Hãy mở website từ địa chỉ GitHub Pages chính thức của dự án hoặc truy cập mục Releases trong kho SmartRideAI.</p><button class="button button-primary" data-close-modal>Đã hiểu</button></div></div>
-  <script src="site-config.js"></script><script src="app.js"></script>
+  <script src="site-config.js" defer></script><script src="app.js" defer></script>
 </body>
 </html>
