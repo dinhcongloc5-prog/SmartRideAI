@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartrideai-app.inwardcarol64.chatgpt.site/sitemap.xml
