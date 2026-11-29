@@ -2,7 +2,7 @@ const config = window.SMART_RIDE_CONFIG || {};
 const modal = document.querySelector("#release-modal");
 
 function resolveDownloadUrl() {
-  if (window.location.hostname.endsWith(".github.io")) return "SmartRideAI-1.2.1.zip";
+  if (window.location.hostname.endsWith(".github.io")) return "SmartRideAI.apk";
   if (config.playStoreUrl !== "github-release-auto") return config.playStoreUrl || "";
   const isGitHubPages = window.location.hostname.endsWith(".github.io");
   if (!isGitHubPages) return "";
@@ -26,6 +26,30 @@ document.querySelectorAll("[data-play-link]").forEach((link) => {
     link.href = downloadUrl;
     link.removeAttribute("aria-disabled");
     link.querySelector("span")?.replaceChildren("Tải APK trên GitHub");
+    link.addEventListener("click", async (event) => {
+      if (!window.location.hostname.endsWith(".github.io")) return;
+      event.preventDefault();
+      const label = link.querySelector("span");
+      const original = label?.textContent || "Tải APK trên GitHub";
+      if (label) label.textContent = "Đang chuẩn bị tải…";
+      try {
+        const response = await fetch("SmartRideAI.apk?download=1", { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const blob = await response.blob();
+        const objectUrl = URL.createObjectURL(blob);
+        const download = document.createElement("a");
+        download.href = objectUrl;
+        download.download = "SmartRideAI.apk";
+        document.body.appendChild(download);
+        download.click();
+        download.remove();
+        setTimeout(() => URL.revokeObjectURL(objectUrl), 15000);
+        if (label) label.textContent = "Đã bắt đầu tải APK";
+      } catch (error) {
+        if (label) label.textContent = original;
+        window.location.href = "SmartRideAI.apk";
+      }
+    });
   } else {
     link.href = "#";
     link.setAttribute("aria-disabled", "true");
