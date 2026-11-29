@@ -17,3 +17,9 @@ Bản thử nghiệm công khai dành cho Android.
 - Bản APK chỉ cài được trên Android; iPhone không cài được tệp APK.
 - Khi Android hỏi quyền cài ứng dụng từ nguồn này, hãy kiểm tra đúng tên tệp `SmartRideAI.apk` trước khi xác nhận.
 
+## Kiểm tra tệp tải về
+
+SHA-256 của `SmartRideAI.apk`:
+
+`A6B0A23FAF97AB36799669A8BDA102534D49CCC40E653EE2FCFF46AFFC43C099`
+
